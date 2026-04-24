@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Signup</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="signup-page">
+<div class="logo-img">
+
+<img src="./img/facebook logo.svg" alt="">
+
+<div class="input-box">
+
+<div class="text-one">Create a new account</div>
+<div class="quick-para">It's quick and easy.</div>
+<hr>
+
+<!-- NAMES FIX -->
+<div class="names-box">
+<input type="text" placeholder="Enter name" id="name">
+<input type="text" placeholder="Enter surname" id="fname">
+</div>
+
+<p>Date of birth</p>
+
+<!-- DOB FIX -->
+<div class="DOB">
+
+<select id="day">
+<option disabled selected>Day</option>
+<option>1</option><option>2</option><option>3</option>
+<option>4</option><option>5</option><option>6</option>
+<option>7</option><option>8</option><option>9</option>
+<option>10</option><option>11</option><option>12</option>
+<option>13</option><option>14</option><option>15</option>
+<option>16</option><option>17</option><option>18</option>
+<option>19</option><option>20</option><option>21</option>
+<option>22</option><option>23</option><option>24</option>
+<option>25</option><option>26</option><option>27</option>
+<option>28</option><option>29</option><option>30</option>
+<option>31</option>
+</select>
+
+<select id="month">
+<option disabled selected>Month</option>
+<option>January</option><option>February</option>
+<option>March</option><option>April</option>
+<option>May</option><option>June</option>
+<option>July</option><option>August</option>
+<option>September</option><option>October</option>
+<option>November</option><option>December</option>
+</select>
+
+<select id="year">
+<option disabled selected>Year</option>
+<option>2025</option><option>2024</option><option>2023</option>
+<option>2022</option><option>2021</option><option>2020</option>
+<option>2019</option><option>2018</option><option>2017</option>
+<option>2016</option><option>2015</option><option>2014</option>
+<option>2013</option><option>2012</option><option>2011</option>
+<option>2010</option><option>2009</option><option>2008</option>
+<option>2007</option><option>2006</option><option>2005</option>
+<option>2004</option><option>2003</option><option>2002</option>
+<option>2001</option><option>2000</option>
+</select>
+
+</div>
+
+<p>Gender?</p>
+
+<!-- GENDER FIX -->
+<div class="gender">
+<div class="men">Men <input type="radio" name="gender" value="Male"></div>
+<div class="female">Female <input type="radio" name="gender" value="Female"></div>
+<div class="custom">Custom <input type="radio" name="gender" value="Custom"></div>
+</div>
+
+<!-- EMAIL + PASS -->
+<div class="input1">
+<input type="text" placeholder="Mobile or Email" id="email-box">
+</div>
+
+<div class="input2">
+<input type="password" placeholder="New password" id="pass-box">
+</div>
+
+<p class="p1">People who use our service may have uploaded your contact information.</p>
+
+<p class="p2">By clicking Sign up, you agree to our Terms.</p>
+
+<!-- BUTTON FIX -->
+<button class="signup-btn" onclick="signupUser()">Sign up</button>
+
+<p class="p3">Already have an account?</p>
+
+</div>
+</div>
+
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
